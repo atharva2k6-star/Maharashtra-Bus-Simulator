@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maharashtra Bus Simulator 3D</title>
+    <meta
+      name="description"
+      content="Interactive 3D Indian bus simulator set across Maharashtra routes featuring 6 coach classes, dynamic weather, cabin controls, live route map, and Marathi/Hindi terminal PA announcements."
+    />
+    <meta property="og:title" content="Maharashtra Bus Simulator 3D" />
+    <meta property="og:image" content="preview.jpg" />
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background: radial-gradient(circle at top, #1f2937 0%, #090d14 70%);
+        color: #f8fafc;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      main {
+        width: min(760px, 100%);
+        background: rgba(15, 23, 42, 0.88);
+        border: 1px solid rgba(148, 163, 184, 0.24);
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+      img {
+        width: 100%;
+        display: block;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
+      .content {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      h1 {
+        font-size: clamp(1.5rem, 3vw, 2rem);
+        letter-spacing: 0.02em;
+      }
+      p {
+        color: #cbd5e1;
+        line-height: 1.55;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .tags span {
+        font-size: 0.78rem;
+        padding: 5px 10px;
+        border-radius: 999px;
+        background: rgba(249, 115, 22, 0.16);
+        border: 1px solid rgba(251, 146, 60, 0.4);
+        color: #fdba74;
+      }
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        align-self: flex-start;
+        margin-top: 6px;
+        padding: 12px 22px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #ea580c, #f59e0b);
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 0 8px 22px rgba(234, 88, 12, 0.35);
+      }
+      .cta:hover {
+        filter: brightness(1.08);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="preview.jpg" alt="Maharashtra Bus Simulator 3D" />
+      <div class="content">
+        <h1>Maharashtra Bus Simulator 3D</h1>
+        <p>
+          An interactive 3D Indian bus simulator set across Maharashtra routes featuring 6 coach classes
+          (AC Sleeper, Seater, Non-AC), dynamic time-of-day and weather, live route map, cabin controls,
+          multiple camera views, Rupee (&#8377;) fare system, and Marathi/Hindi terminal PA announcements.
+        </p>
+        <div class="tags">
+          <span>3D WebGL</span>
+          <span>Route Planner</span>
+          <span>Dynamic Weather</span>
+          <span>Cabin Controls</span>
+          <span>Marathi &amp; Hindi PA</span>
+        </div>
+        <a
+          class="cta"
+          href="https://maharashtra-express-3d.charmingclef64.chatgpt.site"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Launch Simulator &rarr;
+        </a>
+      </div>
+    </main>
+  </body>
+</html>
